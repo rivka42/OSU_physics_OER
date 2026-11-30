@@ -57,7 +57,7 @@
 			</p>
 			<p>
 				<md>
-					\text{(iv)~~} \oint_S \vec{B}\cdot d\vec{l} = \mu_0 I_{enc}
+					\text{(iv)~~} \oint \vec{B}\cdot d\vec{l} = \mu_0 I_{enc}
 				</md>
 			</p>
 		</sidebyside>

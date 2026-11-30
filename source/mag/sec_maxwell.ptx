@@ -56,7 +56,7 @@
 			</p>
 			<p>
 				<md>
-					\text{(iv)~~} \oint_S \vec{B}\cdot d\vec{l} = \mu_0 I_{enc} + \mu_0 \epsilon_0 \frac{\partial \Phi_E}{\partial t}
+					\text{(iv)~~} \oint \vec{B}\cdot d\vec{l} = \mu_0 I_{enc} + \mu_0 \epsilon_0 \frac{\partial \Phi_E}{\partial t}
 				</md>
 			</p>
 		</sidebyside>

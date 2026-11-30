@@ -121,7 +121,7 @@
 				
 			</p>
 			<p>The <term>Ampère-Maxwell Law</term> combines Ampère's Law with Maxwell's correction to relate the magnetic field around a closed curve to both the current and the changing electric flux passing through the region bounded by the curve: 
-			<md>\oint_S \vec{B}\cdot d\vec{l} = \mu_0 I_{enclosed} + \mu_0 \epsilon_0 \frac{\partial \Phi_E}{\partial t}</md></p>
+			<md>\oint \vec{B}\cdot d\vec{l} = \mu_0 I_{enclosed} + \mu_0 \epsilon_0 \frac{\partial \Phi_E}{\partial t}</md></p>
 			<p>
 				This is a line integral, like the integral for <xref ref="e_to_v"/>. The circle over the integral symbol indicates that this is an integral over a <em>closed path</em>: when this is true, the line integral is known as the <term>circulation</term> of the magnetic field.
 			</p>

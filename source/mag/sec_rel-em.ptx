@@ -31,7 +31,7 @@
 </activity>
 
 <activity>
-	<title>Warm-up</title>
+	<title>Two Moving Charges</title>
 	<statement>
 		<p></p>
 	<p>
@@ -43,7 +43,7 @@
 			<image source="EM-Ref4.png" width = "50%"><description><p>Above: two vertically separated point charges move with speed v to the right.  Below: the same point charges are now stationary in a frame that moves to the right.</p></description></image>
 			</figure>
 	<p>
-		In each frame, write equations for the electric and magnetic fields at the marked point.
+		In each frame, write equations for the electric and magnetic fields created by the bottom charge at the location of the top charge.
 	</p>
 	<p>
 		Compare the magnitudes of the forces between the charges in the two reference frames.
@@ -51,7 +51,123 @@
 </statement>
 </activity>
 
-	
+<principle xml:id="p_field-transformation">
+		<title>Relativistic Field Transformation</title>
+		
+		
+		<statement>
+			<p></p>
+			<p>
+				When the electric and magnetic fields in inertial reference frame 1 are known, they <alert>transform</alert> into different electric and magnetic fields in inertial reference frame 2 that is moving with velocity <m>\vec{v}_{21}</m> relative to frame 1.  The components parallel to the relative velocity are unchanged, while the perpendicular components change as follows:
+				<md>
+					\vec{E}_2^\parallel = \vec{E}_1^\parallel
+				</md>
+				<md>
+					\vec{B}_2^\parallel = \vec{B}_1^\parallel
+				</md>
+				<md>
+					\vec{E}_2^\perp = \gamma\left(\vec{E}_1^\perp + \vec{v}_{21} \times \vec{B}_1\right)
+				</md>
+				<md>
+					\vec{B}_2^\perp = \gamma\left(\vec{B}_1^\perp - \frac{1}{c^2} \vec{v}_{21} \times \vec{E}_1\right)
+				</md>
+			</p>
+			<p>
+				These equations allow you to use known fields in frame 1 (<m>\vec{E}_1</m> and <m>\vec{B}_1</m>) to find transformed fields in frame 2 (<m>\vec{E}_2</m> and <m>\vec{B}_2</m>).  They are valid under for any possible relative speed, which still must be less than the speed of light: <m>v \lt c</m>.  Here <m>\gamma</m> is a relativistic factor:
+				<md>
+					\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}
+				</md>
+				
+			</p>
+		</statement>
+	</principle>
+
+	<activity>
+	<title>Relativistic Factor</title>
+	<statement>
+		<p></p>
+	<p>
+		Evaluate <m>\gamma</m> at the following points:
+		<ul>
+			<li>
+				<p>
+					<m>v = 0</m>
+				</p>
+			</li>
+			<li>
+				<p>
+					<m>v = \frac{3}{5}c</m>
+				</p>
+			</li>
+			<li>
+				<p>
+					<m>v = \frac{4}{5}c</m>
+				</p>
+			</li>
+			<li>
+				<p>
+					<m>v = \frac{24}{25}c</m>
+				</p>
+			</li>
+			<li>
+				<p>
+					<m>v = c</m>
+				</p>
+			</li>
+		</ul>
+	</p>
+	<p>
+		Use your results to graph <m>\gamma</m> vs. <m>v</m>.
+	</p>
+</statement>
+</activity>
+
+<activity>
+	<title>Moving Line of Charge</title>
+	<introduction>
+		<p></p>
+	<p>
+		In the lab frame is a positive line of charge with uniform density <m>+\lambda</m>.  In the frame moving with speed <m>v</m>, the charge also makes a current <m>I = \lambda v</m>.
+
+	</p>
+	<figure xml:id="fig_EM-Ref5">
+			<title>Reference Frames Figure 5</title>
+			<caption>A line of charge in two different reference frames.</caption>
+			<image source="EM-Ref5.png" width = "50%"><description><p>Above: a horizontal line of charge with a point marked a distance s above it.  Below: the same line of charge, now in a reference frame moving to the right, carries current to the left.</p></description></image>
+			</figure>
+</introduction>
+<task>
+	<statement>
+		<p>
+			Find <m>E</m> and <m>B</m> in the lab frame at the marked point.
+		</p>
+	</statement>
+</task>
+<task>
+	<statement>
+		<p>
+			Use the field transformation to find <m>E</m> and <m>B</m> at the marked point in the moving frame.
+		</p>
+	</statement>
+</task>
+<task>
+	<statement>
+		<p>
+			Try to give a physical explanation for each field.
+		</p>
+	</statement>
+</task>
+</activity>
+
+<activity>
+	<title>Relativistic Field Transformation</title>
+	<p>
+		
+	</p>
+	<p>
+		For <m>\vec{v}_{21} = v\hat{z}</m>, write down <m>E_x</m>, <m>E_y</m>, and <m>E_z</m> in frame 2, assuming <alert>no components</alert> in frame 1 are zero.
+	</p>
+</activity>
 	
 
 <!--NO AI-->
