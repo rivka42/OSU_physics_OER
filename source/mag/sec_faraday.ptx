@@ -18,14 +18,16 @@
 
   <subsubsection><title>Key Ideas</title></subsubsection>
 	
-	<definition>
+	<definition xml:id="def_faraday">
 		<title>Faraday's Law</title>
 		<statement>
       <p>
         
       </p>
 			<p><term>Faraday's Law</term> relates the induced electric field around a closed loop to the change in the magnetic flux through that loop:
-        <md> \oint \vec{E} \cdot \vec{dl} = - \frac{\partial \Phi_B}{\partial t}</md></p>
+        <md> \oint \vec{E} \cdot \vec{dl} = - \frac{\partial \Phi_B}{\partial t}</md>
+      </p>
+      <p>
         <ul>
           <li>
             <p>
@@ -48,6 +50,7 @@
             </p>
           </li>
         </ul>
+      </p>
         <p>
           Faraday's Law governs how <em>changing magnetic fields</em> create electric fields.  This is a different way of making electric fields than the presence of stationary charges (as in Gauss's Law), and it makes electric fields that circulate rather than pointing to or from a source.
         </p>

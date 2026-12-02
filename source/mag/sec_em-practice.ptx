@@ -12,6 +12,113 @@
 	<m># \mathrm{~}</m>
 	<m> \mathrm{~}</m>
 	-->
+
+	<subsubsection>
+		<title>Explanation Tasks</title>
+		<investigation>
+			<title>Wave Pulse Speed</title>
+			<introduction>
+				<p>
+					
+				</p>
+				<p>
+					In <xref ref="class_ampere"/>, you used <xref ref="def_ampere"/> to find the magnetic field for an infinite sheet of current made of a collection of wires with number density <m>n</m> each carrying constant current <m>I</m>:
+					<md>
+						B_{sheet} = \frac{\mu_0 nI}{2}
+					</md>
+					In the figure below, this current is shown flowing into the screen.
+				</p>
+				<figure xml:id="fig_EMWavePulse1">
+				<title>EM Wave Pulse Figure 1</title>
+				<caption>The magnetic field near an infinite sheet of constant current.</caption>
+				<image source="mag/EMWavePulse1.png" width = "70%"><description><p>In the middle, a horizontal line represents a sheet of current into the screen.  Above the sheet a B field points to the right, and below the sheet a B field points to the left.  A rectangle with width L is shown centered on the current.</p></description></image>
+				</figure>
+			</introduction>
+			<task>
+				<statement>
+					<p>
+						Suppose the current in the sheet is initially zero, then turned on at <m>t = 0</m>, and that the existence of the magnetic field takes some time to propagate outward at constant speed <m>v</m>.  In this case, the magnetic field is nonzero out to a distance of <m>vt</m> in both directions, but is zero beyond this distance, as shown in the figure below.
+					</p>
+					<figure xml:id="fig_EMWavePulse2">
+				<title>EM Wave Pulse Figure 2</title>
+				<caption>The magnetic field near an infinite sheet of constant current.</caption>
+				<image source="mag/EMWavePulse2.png" width = "70%"><description><p>In the middle, a horizontal line represents a sheet of current into the screen.  Above the sheet, out to a distance vt, a B field points to the right, and below the sheet, out to a distance vt, a B field points to the left.  A rectangle is shown centered on the current.</p></description></image>
+				</figure>
+				<p>
+					Use the rectangular Amperian Loop shown in the figure, which extends vertically just beyond the distance <m>vt</m> and has horizontal width <m>L</m>, and the <xref ref="def_maxwell-ampere"/>, to find the time derivative of the electric flux through the loop.  Write your answer in terms of the magnitude of the magnetic field.  What <em>direction</em> must the electric field point?
+				</p>
+				</statement>
+				<solution>
+					<p>
+						<md>\oint \vec{B}\cdot d\vec{l} = \mu_0 I_{enclosed} + \mu_0 \epsilon_0 \frac{\partial \Phi_E}{\partial t}</md>
+						The magnetic field has not yet reached the ends of the Amperian Loop, so the line intergral on the left-hand side is equal to zero.  The current through the loop is <m>nIL</m>, allowing you to solve for the change in electric flux (substituting in the magnitude of the magnetic field given above):
+						<md>\frac{\partial \Phi_E}{\partial t} = - \frac{nIL}{\epsilon_0} = - \frac{2LB}{\mu_0\epsilon_0} </md>
+						The electric field must point through the loop, either into or out of the screen!
+					</p>
+				</solution>
+			</task>
+			<task>
+				<statement>
+					<p>
+						Since the change in electric flux can be ascribed to the electric field filling more of space (just like the magnetic field!), the flux may be written as the product of the electric field magnitude <m>E</m>, the width <m>L</m>, and the total height <m>2vt</m>:
+						<md>
+							\Phi_E = (E)(L)(2vt)
+						</md>
+						Take the derivative of this expression and use it to find an equation relating the magnitude of the magnetic field <m>B</m> and the magnitude of the electric field <m>E</m>.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						<md>
+							\frac{\partial \Phi_E}{\partial t} = 2ELv
+						</md>
+						<md>\frac{\partial \Phi_E}{\partial t} = -\frac{2LB}{\mu_0\epsilon_0} </md>
+						Setting these equal and solving for <m>B</m> (ignoring the negative sign because you want to relate magnitudes) gives:
+						<md>
+							B = \mu_0\epsilon_0 Ev
+						</md>
+					</p>
+				</solution>
+			</task>
+			<task>
+				<statement>
+					<p>
+						Apply <xref ref="def_faraday"/> to the loop shown in the figure below to find another relationship between the magnitudes of the two fields.
+					</p>
+					<figure xml:id="fig_EMWavePulse3">
+				<title>EM Wave Pulse Figure 3</title>
+				<caption>Perpendicular electric and magnetic fields.</caption>
+				<image source="mag/EMWavePulse3.png" width = "70%"><description><p>A uniform electric field points upward and a uniform magnetic field points out of the board.  A rectangular loop with height h is drawn parallel to the electric field.</p></description></image>
+				</figure>
+				</statement>
+				<solution>
+					<p>
+						<md> \oint \vec{E} \cdot \vec{dl} = - \frac{\partial \Phi_B}{\partial t}</md>
+						<md> EL = vLB</md>
+						<md> E = vB</md>
+					</p>
+				</solution>
+			</task>
+			<task>
+				<statement>
+					<p>
+						Combine your two relationships to solve for the propagation speed <m>v</m>.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						<md>
+							B = \mu_0\epsilon_0 Ev
+						</md>
+						<md> E = vB</md>
+						<md> v = \frac{1}{\sqrt{\mu_0\epsilon_0}}</md>
+						As you saw before, this is the speed of light!
+					</p>
+				</solution>
+			</task>
+		</investigation>
+		
+	</subsubsection>
 		
 	<subsubsection>
 		<title>Numerical Practice</title>

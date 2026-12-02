@@ -10,7 +10,7 @@
 	</p>
   </assemblage>
 
-	<activity>
+	<activity xml:id="class_ampere">
 	<title>Ampère's Law Practice - The Sheet of Current</title>
 	<introduction>
 		<p></p>
