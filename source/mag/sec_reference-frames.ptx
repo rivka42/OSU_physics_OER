@@ -87,7 +87,7 @@
 			</statement>
 			<solution>
 				<p>
-					If you believe the <xref ref="def_lorentz-force"/>, then the force due to the magnetic field must be zero.  This leaves only the electric field able to act a force, only you know from the lab frame that the net force must be zero!  This suggests that the electric field in the <em>charge frame</em> is <alert>different</alert> from the electric field in the <em>lab frame</em>.  In this particular example, since the force is zero, the electric field in the lab frame should also be zero!
+					If you believe the <xref ref="def_lorentz-force"/>, then the force due to the magnetic field must be zero.  This leaves only the electric field able to act a force, only you know from the lab frame that the net force must be zero!  This suggests that the electric field in the <em>charge frame</em> is <alert>different</alert> from the electric field in the <em>lab frame</em>.  In this particular example, since the force is zero, the electric field in the charge frame should also be zero!
 				</p>
 			</solution>
 		</task>

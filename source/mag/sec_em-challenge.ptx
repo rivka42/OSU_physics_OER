@@ -21,20 +21,14 @@
 			
 		</p>
 		<p>
-			An electromagnetic plane wave with amplitude <m>\hat{y}</m> with wavelength <m>\lambda</m> is traveling through a vacuum in the positive <m>x</m>-direction.
+			An electromagnetic plane wave with amplitude <m>E_o \hat{y}</m> with wavelength <m>\lambda</m> is traveling through a vacuum in the positive <m>x</m>-direction.
 		</p>
 		<p>
 			Sketch and label a quantitatively accurate vector map showing both the electric and magnetic fields in the <m>xz</m>-plane at <m>t = 0</m>.  Indicate the direction of travel and the frequency.
 		</p>
 	</investigation>
-
-		</subsubsection>
-
-
-	<subsubsection>
-		<title>A*R*C*S Activities</title>
 	
-	<project>
+	<investigation>
 		<title>Plane Wave II</title>
 		<p>
 			
@@ -43,9 +37,9 @@
 			Consider the plane wave from the previous activity from the perspective of a different reference frame moving in the <m>+x</m>-direction at speed <m>v</m> relative to the original reference frame.
 		</p>
 		<p>
-			Find the electric and magnetic fields in the new reference frame.
+			Describe the directions of the electric and magnetic fields in the new reference frame.  Does the direction of travel change?
 		</p>
-	</project>
+	</investigation>
 		
 </subsubsection>
 

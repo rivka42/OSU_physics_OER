@@ -22,7 +22,7 @@
 					
 				</p>
 				<p>
-					In <xref ref="class_ampere"/>, you used <xref ref="def_ampere"/> to find the magnetic field for an infinite sheet of current made of a collection of wires with number density <m>n</m> each carrying constant current <m>I</m>:
+					In the <xref ref="class_ampere"/>, you used <xref ref="def_ampere"/> to find the magnetic field for an infinite sheet of current made of a collection of wires with number density <m>n</m> each carrying constant current <m>I</m>:
 					<md>
 						B_{sheet} = \frac{\mu_0 nI}{2}
 					</md>
